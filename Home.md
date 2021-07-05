@@ -5,7 +5,7 @@ JPlag is a system that finds similarities among multiple sets of source code fil
 
 JPlag is typically used to detect and thus discourage the unallowed copying of student exercise programs in programming education. But in principle, it can also be used to detect stolen software parts among large amounts of source text or modules that have been duplicated (and only slightly modified). JPlag has already played a part in several intellectual property cases where it has been successfully used by expert witnesses.
 
-JPlag has a powerful graphical interface for presenting its results. See our example.
+JPlag has a powerful graphical interface for presenting its results. See our [example](https://jplag.ipd.kit.edu/example/index.html).
 
 **Just to make it clear**: JPlag does not compare to the internet! It is designed to find similarities among the student solutions, which is usually sufficient for computer programs.
 
