@@ -1,4 +1,4 @@
-_**(Note that this Wiki is currently under construction, but will replace the outdated JPlag website)**_
+_**(Note that this Wiki is currently under construction, but will eventually replace the outdated JPlag website)**_
 
 ## What is JPlag
 JPlag is a system that finds similarities among multiple sets of source code files. This way it can detect software plagiarism. JPlag does not merely compare bytes of text but is aware of programming language syntax and program structure and hence is robust against many kinds of attempts to disguise similarities between plagiarized files. JPlag currently supports Java, C#, C, C++, Scheme, and natural language text.
