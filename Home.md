@@ -14,5 +14,5 @@ JPlag has a powerful graphical interface for presenting its results.
 
 **Just to make it clear**: JPlag does not compare to the internet! It is designed to find similarities among the student solutions, which is usually sufficient for computer programs.
 
-## Getting JPlag
+## Download JPlag
 Download the latest version of JPlag [here](https://github.com/jplag/jplag/releases). The legacy version of JPlag can be downloaded [here](https://github.com/jplag/jplag/releases/tag/v2.12.1-SNAPSHOT). Further details can be found in the [readme](https://github.com/jplag/jplag/blob/master/README.md). If you encounter bugs or other issues, please report them [here](https://github.com/jplag/jplag/issues).
