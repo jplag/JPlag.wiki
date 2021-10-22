@@ -29,7 +29,7 @@ named arguments:
 ## Using JPlag programmatically
 The new API makes it easy to integrate JPlag's plagiarism detection into external Java projects.
 
-#### Example 
+**Example:**
 
 ```java
 JPlagOptions options = new JPlagOptions("/path/to/rootDir", LanguageOption.JAVA_1_9);
@@ -47,7 +47,7 @@ Report report = new Report(outputDir);
 report.writeResult(result);
 ```
 
-#### Class Diagram
+**Class Diagram:**
 <p align="center">
 	<img alt="UMLClassDiagram.png" src="https://raw.githubusercontent.com/jplag/jplag/master/UMLClassDiagram.png" width="800">
 </p>
