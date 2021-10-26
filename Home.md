@@ -15,4 +15,18 @@ JPlag has a powerful graphical interface for presenting its results.
 **Just to make it clear**: JPlag does not compare to the internet! It is designed to find similarities among the student solutions, which is usually sufficient for computer programs.
 
 ## Download JPlag
-Download the latest version of JPlag [here](https://github.com/jplag/jplag/releases). The legacy version of JPlag can be downloaded [here](https://github.com/jplag/jplag/releases/tag/v2.12.1-SNAPSHOT). Further details can be found in the [readme](https://github.com/jplag/jplag/blob/master/README.md). If you encounter bugs or other issues, please report them [here](https://github.com/jplag/jplag/issues).
+Download the latest version of JPlag [here](https://github.com/jplag/jplag/releases). If you encounter bugs or other issues, please report them [here](https://github.com/jplag/jplag/issues).
+
+## JPlag legacy version
+In case you depend on the legacy version of JPlag we refer to the [legacy release v2.12.1](https://github.com/jplag/jplag/releases/tag/v2.12.1-SNAPSHOT) and the [legacy branch](https://github.com/jplag/jplag/tree/legacy). Note that the legacy CLI usage is slightly different.
+
+The following features are only available in version v3.0.0 and onwards:
+* a Java API for third-party integration
+* a simplified command-line interface
+* support for Java files containing new language features
+* improved colors for source codes matches in the report
+* a parallel comparison mode
+
+The following features are currently only supported in the legacy version but will be eventually restored:
+* Result clustering
+* Comparison based on maximum similarity
