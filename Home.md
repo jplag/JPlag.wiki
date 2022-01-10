@@ -17,6 +17,15 @@ Originally, JPlag was developed in 1996 by Guido Mahlpohl and others at the chai
 ## Download JPlag
 Download the latest version of JPlag [here](https://github.com/jplag/jplag/releases). If you encounter bugs or other issues, please report them [here](https://github.com/jplag/jplag/issues).
 
+## Include JPlag as a Dependency
+JPlag is released on [Maven Central](https://search.maven.org/search?q=de.jplag), it can be included as follows:
+```xml
+<dependency>
+  <groupId>de.jplag</groupId>
+  <artifactId>jplag</artifactId>
+</dependency>
+```
+
 ## JPlag legacy version
 In case you depend on the legacy version of JPlag we refer to the [legacy release v2.12.1](https://github.com/jplag/jplag/releases/tag/v2.12.1-SNAPSHOT) and the [legacy branch](https://github.com/jplag/jplag/tree/legacy). Note that the legacy CLI usage is slightly different.
 
