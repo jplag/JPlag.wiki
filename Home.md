@@ -1,5 +1,5 @@
 <p align="center"> 
-	<img alt="JPlag logo" src="https://raw.githubusercontent.com/jplag/jplag/master/jplag/src/main/resources/de/jplag/logo-dark.png" width=300px>
+	<img alt="JPlag logo" src="https://user-images.githubusercontent.com/4396919/190650441-5c9407a0-94db-4b05-ae0d-518427db3529.png" width=300px>
 </p>
 
 ## What is JPlag
