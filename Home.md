@@ -31,13 +31,9 @@ JPlag is released on [Maven Central](https://search.maven.org/search?q=de.jplag)
 ## JPlag legacy version
 In case you depend on the legacy version of JPlag we refer to the [legacy release v2.12.1](https://github.com/jplag/jplag/releases/tag/v2.12.1-SNAPSHOT) and the [legacy branch](https://github.com/jplag/jplag/tree/legacy). Note that the legacy CLI usage is slightly different.
 
-The following features are only available in version v3.0.0 and onwards:
-* a Java API for third-party integration
+The following features are only available in version v4.0.0 and onwards:
+* a modern web-based UI
 * a simplified command-line interface
-* support for Java files containing new language features
-* improved colors for source codes matches in the report
-* a parallel comparison mode
-
-The following features are currently only supported in the legacy version but will be eventually restored:
-* Result clustering
-* Comparison based on maximum similarity
+* support for Kotlin, Scala, Go, Rust, and R
+* support for Java 17 language features
+* a Java API for third-party integration
